@@ -1,0 +1,100 @@
+/* Outer container */
+.c0 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  /* Logo left, nav right, welcome centered with tricks */
+  padding: 20px;
+  position: relative;
+}
+
+/* Logo */
+.c1 img {
+  height: 60px;
+}
+
+/* Welcome text — absolutely center */
+.c2 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.c2 p {
+  font-size: 40px;
+  margin: 0;
+  color: #e91e63;
+  font-weight: bold;
+}
+
+/* Navbar */
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar-nav a:hover {
+  color: #e91e63;
+}
+
+.navbar-nav .active a {
+  color: #e91e63;
+  border-bottom: 2px solid #e91e63;
+  padding-bottom: 5px;
+}
+
+
+.cards {
+  display: flex;
+  gap: 30px;          /* Space between cards */
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.card {
+  width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  background: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+  color: #333;
+}
+
+.card p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.card button {
+  background: #e91e63;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #c2185b;
+}

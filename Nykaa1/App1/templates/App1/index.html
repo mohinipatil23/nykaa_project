@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nykaa Homepage</title>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+ <div class="c0">
+  <div class="c1">
+    <img src="{% static 'images/img_logo.png' %}" alt="Nykaa Logo">
+  </div>
+
+  <div class="c2">
+    <p>Welcome to Nykaa</p>
+  </div>
+
+  <nav class="navbar navbar-default">
+    <div class="container-fluid">
+      <ul class="nav navbar-nav">
+        <li class="active"><a href="#">Nykaa Fashion</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Brands</a></li>
+        <li><a href="#">Beauty Advice</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <img src="{% static 'images/card1.jpg' %}" alt="Hair Care">
+    <h3>Monsoon Hair Care Essentials</h3>
+    <p>Up to 50% Off On Bestsellers</p>
+    <button>Shop Now →</button>
+  </div>
+
+  <div class="card">
+    <img src="{% static 'images/card2.jpg' %}" alt="Survival Guide">
+    <h3>Monsoon Hair Survival Guide</h3>
+    <p>Repair & Protect This Season</p>
+    <button>Shop Now →</button>
+  </div>
+
+  <div class="card">
+    <img src="{% static 'images/card3.jpg' %}" alt="Serum Match">
+    <h3>Find Your Perfect Serum</h3>
+    <p>Targeted Skincare For You</p>
+    <button>Shop Now →</button>
+  </div>
+</div>
+
+  </div>
+    <p> <marquee scrollamount="15">Discover the best in beauty and wellness. Shop top brands in makeup, skincare, haircare, and more — all delivered to your doorstep.</marquee></p>
+  </div>
+
+</body>
+</html>
